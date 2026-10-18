@@ -144,4 +144,4 @@ See [EVENTSUB_EXAMPLES.md](EVENTSUB_EXAMPLES.md) for comprehensive EventSub guid
 
 ## License
 
-MIT License - see [LICENSE](LICENSE)
+Apache License 2.0 - see [LICENSE](LICENSE)

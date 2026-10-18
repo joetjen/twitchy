@@ -77,7 +77,7 @@ defmodule Twitchy.MixProject do
   defp package do
     [
       name: "twitchy",
-      licenses: ["MIT"],
+      licenses: ["Apache-2.0"],
       links: %{
         "GitHub" => "https://github.com/joetjen/twitchy"
       }
